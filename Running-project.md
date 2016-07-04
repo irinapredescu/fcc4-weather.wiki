@@ -1,0 +1,1 @@
+[See it in action here](https://htmlpreview.github.io/?https://github.com/irinapredescu/fcc4-weather/blob/master/index.html)
